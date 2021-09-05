@@ -7,4 +7,5 @@ The average play will most likely only be here for installation. Addons aren't n
 # Creation:
 To simplify the process of creating your own content, Willatendo has included a simple yet powerful way of loading addons. To do so, follow this step-by-step tutorial to create an addon. To clarify, this will not be a Java or Modding tutorial. If you are going to be creating an addon, you should at least know the basics of creating a mod. For this tutorial, I will be using [Eclipse](https://www.eclipse.org/downloads/), my favourite IDE, but you can use anything you want. [IntelliJ](https://www.jetbrains.com/idea/]) or [Visual Studio Code](https://code.visualstudio.com/), anything.
 
-To start, download the source code of the Lost Worlds mod from here. You will need to set it up, you should get everything you need for setup. Once it is setup, you can open it in your preferred IDE.
+To start, download the source code of the Lost Worlds mod from here. You will need to set it up, you should get everything you need for setup. Once it is setup, you can open it in your preferred IDE. It should look like the image below:
+![](https://www.flickr.com/photos/193843765@N05/shares/T713bC)
