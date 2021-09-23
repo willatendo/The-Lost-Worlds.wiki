@@ -1,1 +1,1 @@
-Welcome to the The-Lost-Worlds wiki!
+[HOME PAGE](https://github.com/willatendo/The-Lost-Worlds/wiki/The-Lost-Worlds)
