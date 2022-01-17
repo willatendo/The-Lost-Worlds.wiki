@@ -22,7 +22,9 @@ Although a few different people have worked on the mod, due to behind-the-scenes
 
 Lead Developer/Programer:
 * Willatendo
+
 3d Assets:
 * Dapper Dino (Raptor Rex)
+
 2d Assets:
 * Santispik3 (Former)
